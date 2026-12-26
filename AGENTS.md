@@ -15,6 +15,7 @@ This repository maintains a **ChatGPT Project configuration** for Gacha Advisor.
 - The current knowledge files are in `advisor/`. Use `.agents/skills/gacha-advisor/SKILL.md` for maintenance and review, `.agents/skills/build/SKILL.md` for character builds, and `.agents/skills/meta-preview/SKILL.md` for upcoming versions and pull priorities. Keep shared guidance in `advisor/` and Skill entrypoints under `.agents/skills/`.
 - Keep the three knowledge files canonical. Account facts belong in the matching game section of `advisor/account-snapshots.md`; equipment rules belong in `advisor/equipment-stat-reference.md`; recommendation behavior belongs in `advisor/gacha-game-advisor.md`. Maintenance notes and optional checks belong in `docs/`, not in Project sources.
 - Keep only `advisor/gacha-game-advisor.md` under **8,000 characters**, the repository compatibility ceiling for the Project Instructions field reported by the user. This ceiling does not apply to the two uploaded Project sources; see README for their separately documented upload limits. Do not copy long rosters or stats tables into the instructions.
+- Count Unicode characters, including spaces and line breaks, not UTF-8 bytes.
 - Treat account facts as user-reported; distinguish owned, discussed, and unknown.
 - Revalidate time-sensitive gameplay information with up-to-date reliable sources when research tools are available, documenting date and version. Do not fabricate confirmation.
 - Never infer legal Main Stats from recommendations or assume a stat is optimal because it is legal.
