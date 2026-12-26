@@ -84,6 +84,8 @@ Envie somente esses três documentos, nos destinos acima.
 
 O teto de **8.000 caracteres aplica-se somente a `advisor/gacha-game-advisor.md`**, porque seu conteúdo é colado no campo **Instruções**. Mantemos esse teto com base no limite informado por Cristian para sua interface; a [documentação oficial de Projetos](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) consultada em **2026-10-14** não publica um número de caracteres para esse campo. Conte todo o arquivo, incluindo espaços e quebras de linha, e mantenha-o abaixo desse teto.
 
+A contagem usa caracteres Unicode, incluindo espaços e quebras de linha, não bytes UTF-8.
+
 Os arquivos **`account-snapshots.md` e `equipment-stat-reference.md` são fontes anexadas** e podem ultrapassar 8.000 caracteres. A [documentação oficial de uploads](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt), consultada em **2026-10-14**, informa até **512 MB por documento** e **2 milhões de tokens por arquivo de texto/documento**. Tokens não equivalem a caracteres. O número de arquivos por Projeto depende do plano: Free, 5; Go/Plus, 25; Edu/Pro/Business/Enterprise, 40. Esses são limites de upload, não garantia de que todo o conteúdo será usado em cada resposta; não é necessário encurtar ou dividir nossas fontes apenas por passarem de 8.000 caracteres.
 
 A separação permanece: comportamento nas instruções; regras e dados detalhados nas duas fontes. Limites do produto podem mudar; consulte os links ao enfrentar um erro de upload ou de tamanho. Não use limites da API ou de GPTs personalizados como limites de Projetos ChatGPT.

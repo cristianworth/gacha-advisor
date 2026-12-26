@@ -2,5 +2,8 @@
 .env
 .env.*
 !.env.example
-/exports/
-/output/
+exports/
+output/
+*.har
+*GOOD*.json
+*hoyolab*.json
